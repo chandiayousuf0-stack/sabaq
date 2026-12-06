@@ -13,6 +13,7 @@ int paka_bill = (int)total_bill;
 cout<<"total_bill= :"<<paka_bill<<endl;
 double cash;
 cin>>cash;
+cout<<"cash = "<<cash <<endl;
 cout<<"Baqi Wapas = "<< (cash-paka_bill);
 return 0;
 }
