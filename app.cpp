@@ -2,7 +2,7 @@
 #include <iostream>
 using namespace std;
 int main(){
-version 0.3
+cout<<"version 0.3"<<endl;
 cout<<"KHUSH AMDEED YUNUS SHOP"<<endl;
 double apple,mango;
 cout<<"apple price = "<<apple;
