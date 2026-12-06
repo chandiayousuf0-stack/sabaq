@@ -15,12 +15,12 @@ else:
     # 2. Web screen par user se qeematein lena
     apple = st.number_input("سیب کی قیمت (Apple Price):", min_value=0.0, step=10.0)
     mango = st.number_input("آم کی قیمت (Mango Price):", min_value=0.0, step=10.0)
-   
+    cash = st.number_input("گاہک نے کتنے پیسے دیے (Cash Given):", min_value=0.0, step=50.0)  
 
     if st.button("🧾 بل بنائیں (Run app.cpp)"):
         # 3. Teeno qeematein seedha app.cpp ke cin mein bhejna
         inputs = f"{apple}\n{mango}\n{cash}\n"
         run_process = subprocess.run(["./yunus_bin"], input=inputs, capture_output=True, text=True)
         
-        st.success("✅ آپ کی app.cpp کا تیار کردہ بل:") cash = st.number_input("گاہک نے کتنے پیسے دیے (Cash Given):", min_value=0.0, step=50.0)
+        st.success("✅ آپ کی app.cpp کا تیار کردہ بل:") 
         st.code(run_process.stdout)
