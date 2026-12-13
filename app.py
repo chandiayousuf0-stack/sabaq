@@ -56,7 +56,7 @@ else:
 final_bill = total_bill - discount
 print("final_bill:",final_bill)
 cash = float(input("wasool shudah naqd raqm (Rs):"))
-udhar = final_bill-cash
+udhar = final_bill-cash #ye chek
 if(udhar == 0):
     print("mukamal naqd bill ada hu gaya")
 else:
