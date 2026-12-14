@@ -89,7 +89,6 @@ qty1 = st.number_input("Item 1 ki miqdar:", min_value=0.0)
 item2 = st.text_input("Item 2 darj krein:").strip().lower()
 qty2 = st.number_input("Item 2 ki miqdar:", min_value=0.0)
 
-cash = st.number_input("Wasool shudah naqd raqm (Rs):", min_value=0.0)
 
 
 # ==============================================================================
@@ -144,7 +143,7 @@ if st.button("Final Bill Banayein"):
 
     final_bill = total_bill - discount
     st.success("Final Bill (Discount ke baad): " + str(final_bill) + " Rs")
-
+    cash = st.number_input("Wasool shudah naqd raqm (Rs):", min_value=0.0)
     # --- Naqd aur Udhar Khata (Aap ka asal code) ---
     udhar = final_bill - cash
     if (udhar == 0):
